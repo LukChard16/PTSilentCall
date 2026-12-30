@@ -1,0 +1,10 @@
+Package: com.123bnb.ptsilentcall
+Name: PTSilentCall
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 锁屏来电静音 + 解锁来电收进灵动岛（岛下沿显示通讯录姓名或真实号码）。五项设置：总开关 / 静音（锁屏）/ 来电收岛（解锁）/ 仅在专注模式下生效 / 生效线路（只对选定 SIM 卡动作）。
+Maintainer: 123bnb
+Author: 123bnb
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.123bnb.ptprobe
